@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/lauren-website/static/css/main.03480e9b.css",
+    "main.js": "/lauren-website/static/js/main.9d334955.js",
+    "static/js/337.90f727b2.chunk.js": "/lauren-website/static/js/337.90f727b2.chunk.js",
+    "static/js/455.03dd7b78.chunk.js": "/lauren-website/static/js/455.03dd7b78.chunk.js",
+    "index.html": "/lauren-website/index.html",
+    "main.03480e9b.css.map": "/lauren-website/static/css/main.03480e9b.css.map",
+    "main.9d334955.js.map": "/lauren-website/static/js/main.9d334955.js.map",
+    "337.90f727b2.chunk.js.map": "/lauren-website/static/js/337.90f727b2.chunk.js.map",
+    "455.03dd7b78.chunk.js.map": "/lauren-website/static/js/455.03dd7b78.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.03480e9b.css",
+    "static/js/main.9d334955.js"
+  ]
+}
